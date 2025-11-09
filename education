@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Education Background | Sachin Mishra</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      color: #222;
+    }
+    .education {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    h2 {
+      text-align: center;
+      color: #003366;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    .edu-item {
+      background: #fff;
+      padding: 15px 20px;
+      border-left: 4px solid #003366;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    .degree {
+      font-weight: 600;
+      color: #00264d;
+      font-size: 18px;
+    }
+    .institution {
+      color: #444;
+      font-size: 16px;
+    }
+    .year {
+      color: #777;
+      font-size: 14px;
+    }
+    .current {
+      color: #007bff;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="education">
+    <h2>Education Background</h2>
+
+    <div class="edu-item">
+      <div class="degree">Bachelor of Commerce (B.Com)</div>
+      <div class="institution">Thakur College of Science and Commerce, Mumbai University</div>
+      <div class="year">Completed: 2021</div>
+    </div>
+
+    <div class="edu-item">
+      <div class="degree">Master of Commerce (M.Com) in E-commerce</div>
+      <div class="institution">Thakur College of Science and Commerce, Mumbai University</div>
+      <div class="year">Completed: 2024</div>
+    </div>
+
+    <div class="edu-item">
+      <div class="degree">MBA in Financial Markets</div>
+      <div class="institution">Lovely Professional University (LPU)</div>
+      <div class="year current">Currently Pursuing (2024–2026)</div>
+    </div>
+  </div>
+</body>
+</html>
